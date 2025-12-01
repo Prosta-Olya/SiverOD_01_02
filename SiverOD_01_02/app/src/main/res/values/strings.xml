@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">SiverOD_01_02</string>
+    <string name="zagolov1">Геометрические фигуры</string>
+    <string name="button1">Начать</string>
+    <string name="button2">Выполнить рассчет</string>
+    <string name="text1">Выберите фигуру</string>
+    <string name="text2">Введите данные для рассчета</string>
+    <string name="res">Результат</string>
+    <string name="figure">Фигура</string>
+    <string name="back">Назад</string>
+</resources>
